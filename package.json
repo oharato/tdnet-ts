@@ -34,15 +34,15 @@
     "oxlint": "^1.49.0",
     "pdfreader": "^3.0.8",
     "typescript": "^5.9.3",
-    "vite": "^7.3.1",
-    "vitest": "^4.0.18"
+    "vite": "^7.3.7",
+    "vitest": "^4.1.11"
   },
   "dependencies": {
     "@google/genai": "^1.42.0",
     "@oharato/pdf2md-ts": "^0.1.4",
     "@opendataloader/pdf": "^1.10.1",
     "dotenv": "^17.3.1",
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "jszip": "^3.10.2",
     "llama-parse": "^0.1.0"
   },
